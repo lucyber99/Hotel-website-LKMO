@@ -7,7 +7,7 @@ const UpdateRoomPage = async ({
 }:{
     params:{id: string}
 }) => {
-    const roomId = (await params).id;
+    const roomId = params.id;
     if(!roomId) return notFound();
   return (
     <div className="max-w-screen-xl py-4 py16 mt-10 mx-auto">

@@ -1,7 +1,7 @@
 import {Metadata} from "next";
-import DashboardCards from '@/app/components/admin/room/dashboard-cards'
+import DashboardCards from '@components/admin/dashboard-cards'
 import { Suspense } from "react";
-import ReservationList from "@/app/components/admin/reservation-list";
+import ReservationList from "@components/admin/reservation-list";
 
 export const metadata: Metadata ={
     title: "Dashboard"
@@ -9,7 +9,7 @@ export const metadata: Metadata ={
 
 const DashboardPage = () => {
   return (
-    <div className='py-20 mt-10'>
+    <div className='max-w-screen-xl px-4 py-16 mt-10 mx-auto'>
         <h1 className='text-4xl fond-bold text-gray-800'>Dashboard</h1>
         <Suspense fallback={<p>Loading cards...</p>}>
         <DashboardCards/>

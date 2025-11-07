@@ -1,4 +1,3 @@
-import React from 'react'
 import { getReservationById } from '@/lib/data';
 import { formatCurrency, formatDate } from '@/lib/utils';
 import { differenceInCalendarDays } from 'date-fns';
@@ -7,6 +6,8 @@ import { notFound } from 'next/navigation';
 const ReservationDetail = async ({reservationId}: {reservationId: string}) => {
     const reservation = await getReservationById(reservationId);
     if(!reservation) return notFound();
+    console.log("Reservation ID: ", reservationId);
+    console.log("Reservation data: ", reservation);
   return (
     <div className='w-full p-4 bg-white border border-gray-200 rounded-sm shadow'>
         <div className="grid md:grid-cols-2 md:gap-5">

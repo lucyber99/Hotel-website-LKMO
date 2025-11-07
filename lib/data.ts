@@ -87,6 +87,7 @@ export const getReservationById = async (id: string) => {
       return result;
     } catch (error) {
       console.log(error);
+      
     }
   };
   
